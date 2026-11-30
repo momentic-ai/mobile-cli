@@ -1,5 +1,12 @@
 # momentic-mobile
 
+## 1.48.5
+
+### Patch Changes
+
+- 43a73fc: Add mobile support to the QA CLI
+- 00b6ade: Copy complete saved run output values
+
 ## 1.48.4
 
 ### Patch Changes
