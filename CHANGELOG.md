@@ -1,5 +1,11 @@
 # momentic-mobile
 
+## 1.48.6
+
+### Patch Changes
+
+- f5c844f: Connect the QA CLI through browser onboarding; time out stalled sign-in requests.
+
 ## 1.48.5
 
 ### Patch Changes
