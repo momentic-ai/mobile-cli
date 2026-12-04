@@ -1,5 +1,15 @@
 # momentic-mobile
 
+## 1.49.1
+
+### Patch Changes
+
+- b5310b8: Add mobile startup latency measurements and release devices when setup finishes after cancellation.
+- a7e80d0: Update dependencies to pick up security fixes.
+- 776547e: Improve model latency and cache hit rate for agents.
+- 3dbf314: Document how to validate saved browser tests for unattended runs in the bundled `momentic-test` skill.
+- 992891e: The `momentic-test` skill now runs approved side-effect steps once in the authoring session instead of rerunning the whole test
+
 ## 1.49.0
 
 ### Minor Changes
