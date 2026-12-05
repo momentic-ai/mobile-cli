@@ -1,5 +1,11 @@
 # momentic-mobile
 
+## 1.49.2
+
+### Patch Changes
+
+- 154064e: Security hardening for tracing.
+
 ## 1.49.1
 
 ### Patch Changes
