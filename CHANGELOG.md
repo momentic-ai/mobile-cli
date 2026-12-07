@@ -1,5 +1,16 @@
 # momentic-mobile
 
+## 1.49.3
+
+### Patch Changes
+
+- 7a43604: Make screen readers announce the Platform, Region, and Logcat capture labels in the mobile editor.
+- 840f43c: Security updates.
+- ec269b2: Clarify Momentic target and host guidance.
+- 05b3625: Bump the bundled undici 6.x to 6.29.2 (CVE-2026-138000, CVE-2026-141997).
+- 5d99688: Security dependency updates.
+- 8936f68: Keep the run archive URL editable until you submit it, and let you correct it after a failed load.
+
 ## 1.49.2
 
 ### Patch Changes
