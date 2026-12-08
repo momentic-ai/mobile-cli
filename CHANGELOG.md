@@ -1,5 +1,18 @@
 # momentic-mobile
 
+## 1.49.4
+
+### Patch Changes
+
+- c945a3e: Fix browser installation and launch on Ubuntu 26.04 and newer Ubuntu-family systems.
+- d4b7ba1: Upload iOS simulator builds with the `.app` folder at the archive root.
+- 6652673: Bump the bundled brace-expansion to 5.0.12 and fast-uri to 3.1.9 for security advisories.
+- 9020acf: Remove the repeated subtitle from the mobile test creation dialog.
+- d26d04a: Bump bundled dependencies with security advisories: glob to 13.0.7, hono to 4.13.16, @hono/node-server to 2.1.6 and joi to 18.3.1 in `momentic`; glob to 13.0.7, morgan to 1.12.1, ip-address to 10.7.4 and @appium/support to 7.2.6 in `momentic-mobile`.
+- a89befb: Fix hover and clicks opening the wrong repository row in Safari.
+- 859199f: Fix variable display in the editor.
+- 0ccb63e: Support GitHub pull request test summaries from Expo Workflows without Git metadata overrides.
+
 ## 1.49.3
 
 ### Patch Changes
