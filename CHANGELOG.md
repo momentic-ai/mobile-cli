@@ -1,5 +1,12 @@
 # momentic-mobile
 
+## 1.49.6
+
+### Patch Changes
+
+- b4bfd96: Announce whether Setup, Main, and Teardown are expanded in the mobile test editor.
+- e75d768: Better failure handling for screenshot timeouts
+
 ## 1.49.5
 
 ### Patch Changes
