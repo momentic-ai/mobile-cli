@@ -1,5 +1,13 @@
 # momentic-mobile
 
+## 1.49.7
+
+### Patch Changes
+
+- 6a7a071: Show unexpired product updates regardless of signup date, and keep the floating card visible after closing the dialog.
+- 1e896b1: `momentic app`, `momentic results view` and the mobile editor now listen on localhost only.
+- ffcbd73: Say how long a timed-out request to the Momentic API waited instead of showing an empty error.
+
 ## 1.49.6
 
 ### Patch Changes
