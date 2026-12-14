@@ -1,5 +1,11 @@
 # momentic-mobile
 
+## 1.49.8
+
+### Patch Changes
+
+- 36ece7f: Fix iOS typing failures when entering long strings containing emojis.
+
 ## 1.49.7
 
 ### Patch Changes
