@@ -1,5 +1,15 @@
 # momentic-mobile
 
+## 1.50.0
+
+### Minor Changes
+
+- 8c6729c: Use local MCP tools for documentation, run history, and quarantines with one CLI sign-in.
+
+### Patch Changes
+
+- 0f77e5e: Android and iOS tests can now recover failed steps using the current screen, test history and knowledge base without repeating actions that already succeeded.
+
 ## 1.49.8
 
 ### Patch Changes
