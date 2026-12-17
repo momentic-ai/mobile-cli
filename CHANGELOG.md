@@ -1,5 +1,17 @@
 # momentic-mobile
 
+## 1.51.0
+
+### Minor Changes
+
+- 58824da: Choose real devices for individual mobile tests or an entire project.
+
+### Patch Changes
+
+- 65053c2: Show a centered empty state for empty folders and an empty assets list in the local app.
+- 9b327fe: The `momentic-test` skill now creates every new test with `momentic_test_create`, says when to write steps directly in YAML and when to build them live with the MCP tools, and describes creating and removing test data as best practice in shared environments.
+- dcb49cb: Record up to 30 minutes of video on local Android emulators with FFmpeg on PATH. Without FFmpeg, videos keep the first 3 minutes.
+
 ## 1.50.0
 
 ### Minor Changes
