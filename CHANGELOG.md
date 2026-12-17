@@ -127,7 +127,7 @@
   unknown observations and private details. Deploy API support before CLI clients
   send observations; clients that omit the field remain compatible with older
   servers.
-- 25ff611: Fix opening Android apps by package name on Expo devices.
+- 25ff611: Fix opening Android apps by package name on hosted emulators.
 
 ## 1.48.1
 
@@ -194,7 +194,7 @@
 ### Patch Changes
 
 - 1b4995b: Stop listing iOS device .ipa files in asset upload help and errors.
-- 44f1759: Install uploaded Android and iOS builds on an active AWS Device Farm session.
+- 44f1759: Install uploaded Android and iOS builds during an active real-device session.
 - c9c30bf: Make mobile AI actions more reliable when extracting every row from a long scrollable list.
 - adca5c6: On Android devices with shell access, Open App asks you to set `activityName` when the app has multiple launchers and Android has no default.
 - fdafdbf: Report invalid iOS simulator builds as configuration errors instead of emulator startup failures, without retrying setup.
@@ -204,7 +204,7 @@
 - 9ee85f0: The MCP server now tells your coding agent when it can't reach Momentic, instead of failing to start.
 - 64a6fa1: Fix Android Open App for apps with multiple launcher activities.
 - f62d3f0: Say how many attempts failed when the Momentic server can't be reached during the authentication check.
-- 49feb63: List installed Android apps on AWS Device Farm.
+- 49feb63: List installed Android apps on real devices.
 - 5685377: Fix installed app listing and Wi-Fi toggles on hosted Android devices, and report when a connectivity change does not take effect.
 - 63e950d: Correct module input and preview guidance. Clarify failure diagnosis,
   end-to-end checkpoints, and QA scope and spending safeguards.
