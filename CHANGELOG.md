@@ -1,5 +1,16 @@
 # momentic-mobile
 
+## 1.51.1
+
+### Patch Changes
+
+- c7dd76e: With `login --no-browser`, the sign-in prompt now says to open the link instead of saying it is opening a browser.
+- 02e21be: Route all device assets automatically.
+- cbb5b71: Fix Android screen checks for text containing special characters such as ampersands.
+- 91b21da: Fix iOS screen checks for text containing special characters such as ampersands.
+- ccc6bd3: Runs that hit your organization's concurrent emulator limit show "Emulator limit reached" with a retry hint instead of a configuration error, and skills and install-mcp next steps only suggest login when you aren't signed in. The momentic-test skill tells agents to fix lint warnings, since lint exits 0 when a step has a field it ignores. When qa mobile runs the Momentic Mobile CLI, its skills and install-mcp next steps name `qa mobile` commands.
+- c85d139: Reduce delays on Android and iOS by checking screen readiness before waiting for the screen to settle.
+
 ## 1.51.0
 
 ### Minor Changes
