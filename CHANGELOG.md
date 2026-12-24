@@ -1,5 +1,18 @@
 # momentic-mobile
 
+## 1.52.0
+
+### Minor Changes
+
+- 49fffa8: Run mobile tests on hosted iPad, iPhone Duo and Android tablet devices. Choose the device model in a test's options or set emulator.remoteEmulatorSettings.iosDeviceModel and androidDeviceModel. Local iOS simulators now accept iPad device types. When you start the editor, the CLI warns you if it doesn't recognize a saved device model and shows you how to upgrade.
+
+### Patch Changes
+
+- a5b6e3c: Bump bundled js-yaml to 4.3.3 to fix a denial-of-service advisory.
+- 618d007: CLI upgrades keep Momentic in production dependencies if your project already lists it there.
+- 1717fc4: Report when an uploaded build could not be synced for remote emulators and simulators, instead of a plain success.
+- 1b6b000: Warn in the desktop app's upload dialog when an uploaded build could not be synced for remote emulators and simulators, instead of a plain success.
+
 ## 1.51.1
 
 ### Patch Changes
