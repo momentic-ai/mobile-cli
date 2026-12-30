@@ -1,5 +1,11 @@
 # momentic-mobile
 
+## 1.53.1
+
+### Patch Changes
+
+- 3196f13: Help coding agents recognize testing and QA requests even when you don't mention Momentic or Mo by name.
+
 ## 1.53.0
 
 ### Minor Changes
